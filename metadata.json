@@ -1,0 +1,8 @@
+{
+  "name": "Cute Pet Care Flyer Maker",
+  "description": "Customize pet artwork, headings, services, contacts & themes to create 100% vector printable US Letter and A4 pet care flyers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
